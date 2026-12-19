@@ -1,0 +1,247 @@
+# Schema-validated source of truth for Awesome Local-First AI Systems.
+# Run `python3 tools/build_directory.py` to audit schema/licenses and compile README.md + SVG stats.
+
+[meta]
+title = "Awesome Local-First AI & Edge Inference Systems"
+maintainer = "krishivmshah-source"
+schema_version = "1.0"
+
+[[projects]]
+name = "llama.cpp"
+repo = "ggml-org/llama.cpp"
+url = "https://github.com/ggml-org/llama.cpp"
+category = "Quantized Inference Kernels"
+status = "ACTIVE"
+license = "MIT"
+language = "C/C++"
+hardware = ["CPU-SIMD", "Apple-Silicon", "RPi5", "CUDA/Vulkan"]
+ram_floor = "<4GB-RAM"
+summary = "Reference GGUF quantized LLM/VLM runtime with hand-tuned ARM NEON, AVX-512, Metal, and Vulkan kernels."
+
+[[projects]]
+name = "baremetal-int4"
+repo = "krishivmshah-source/baremetal-int4"
+url = "https://github.com/krishivmshah-source/baremetal-int4"
+category = "Quantized Inference Kernels"
+status = "ACTIVE"
+license = "MIT"
+language = "Rust"
+hardware = ["CPU-SIMD", "RPi5", "Apple-Silicon"]
+ram_floor = "<100MB"
+summary = "Zero-dependency std Rust Group-32 Activation-Aware Q4_AWQ Vision-Language micro-inference runner (+20.8 dB outlier SQNR, 6.4x compression)."
+
+[[projects]]
+name = "candle"
+repo = "huggingface/candle"
+url = "https://github.com/huggingface/candle"
+category = "Quantized Inference Kernels"
+status = "ACTIVE"
+license = "Apache-2.0"
+language = "Rust"
+hardware = ["CPU-SIMD", "WebAssembly", "CUDA", "Apple-Silicon"]
+ram_floor = "<1GB-RAM"
+summary = "Minimalist Rust tensor and serverless/Wasm inference framework eliminating heavy Python runtime overhead."
+
+[[projects]]
+name = "mlx"
+repo = "ml-explore/mlx"
+url = "https://github.com/ml-explore/mlx"
+category = "Quantized Inference Kernels"
+status = "ACTIVE"
+license = "MIT"
+language = "C++/Python"
+hardware = ["Apple-Silicon"]
+ram_floor = "<4GB-RAM"
+summary = "Unified-memory array framework eliminating CPU-to-GPU buffer copies on Apple M-series SoCs."
+
+[[projects]]
+name = "burn"
+repo = "tracel-ai/burn"
+url = "https://github.com/tracel-ai/burn"
+category = "Quantized Inference Kernels"
+status = "ACTIVE"
+license = "Apache-2.0"
+language = "Rust"
+hardware = ["WebGPU", "CPU-SIMD", "Vulkan"]
+ram_floor = "<1GB-RAM"
+summary = "Backend-agnostic Rust deep learning runtime compiling custom fused kernels to WebGPU, Metal, and NdArray."
+
+[[projects]]
+name = "sqlite-vec"
+repo = "asg017/sqlite-vec"
+url = "https://github.com/asg017/sqlite-vec"
+category = "Embedded Vector & Hybrid Retrieval"
+status = "ACTIVE"
+license = "MIT"
+language = "C"
+hardware = ["CPU-SIMD", "RPi5", "WebAssembly"]
+ram_floor = "<100MB"
+summary = "Zero-dependency pure-C SQLite extension for float, int8, and binary-quantized vector search anywhere SQLite runs."
+
+[[projects]]
+name = "build-your-own-hybrid-rag"
+repo = "krishivmshah-source/build-your-own-hybrid-rag"
+url = "https://github.com/krishivmshah-source/build-your-own-hybrid-rag"
+category = "Embedded Vector & Hybrid Retrieval"
+status = "ACTIVE"
+license = "MIT"
+language = "Rust/Python"
+hardware = ["CPU-SIMD", "RPi5"]
+ram_floor = "<100MB"
+summary = "Zero-crate hybrid local RAG engine implementing AST-boundary chunking, LEB128 varint BM25+ with MaxScore, HNSW, and RRF."
+
+[[projects]]
+name = "usearch"
+repo = "unum-cloud/usearch"
+url = "https://github.com/unum-cloud/usearch"
+category = "Embedded Vector & Hybrid Retrieval"
+status = "ACTIVE"
+license = "Apache-2.0"
+language = "C++/Rust"
+hardware = ["CPU-SIMD", "RPi5"]
+ram_floor = "<100MB"
+summary = "Single-header SimSIMD-accelerated HNSW engine supporting f16, i8, and single-bit Hamming quantization."
+
+[[projects]]
+name = "tantivy"
+repo = "quickwit-oss/tantivy"
+url = "https://github.com/quickwit-oss/tantivy"
+category = "Embedded Vector & Hybrid Retrieval"
+status = "MATURE"
+license = "MIT"
+language = "Rust"
+hardware = ["CPU-SIMD"]
+ram_floor = "<100MB"
+summary = "Lucene-inspired memory-mapped full-text BM25 search library in Rust with SIMD bitpacking and WAND pruning."
+
+[[projects]]
+name = "lancedb"
+repo = "lancedb/lancedb"
+url = "https://github.com/lancedb/lancedb"
+category = "Embedded Vector & Hybrid Retrieval"
+status = "ACTIVE"
+license = "Apache-2.0"
+language = "Rust"
+hardware = ["CPU-SIMD", "Apple-Silicon"]
+ram_floor = "<1GB-RAM"
+summary = "Disk-native columnar Lance format pairing IVF-PQ/HNSW vector search with zero-copy Arrow scans."
+
+[[projects]]
+name = "web-llm"
+repo = "mlc-ai/web-llm"
+url = "https://github.com/mlc-ai/web-llm"
+category = "WebGPU & Browser Wasm Runtimes"
+status = "ACTIVE"
+license = "Apache-2.0"
+language = "TypeScript/C++"
+hardware = ["WebGPU", "WebAssembly"]
+ram_floor = "<4GB-RAM"
+summary = "In-browser MLC/TVM WebGPU shader execution delivering native-class token throughput with zero server egress."
+
+[[projects]]
+name = "transformers.js"
+repo = "huggingface/transformers.js"
+url = "https://github.com/huggingface/transformers.js"
+category = "WebGPU & Browser Wasm Runtimes"
+status = "ACTIVE"
+license = "Apache-2.0"
+language = "TypeScript"
+hardware = ["WebGPU", "WebAssembly"]
+ram_floor = "<1GB-RAM"
+summary = "ONNX Runtime Web bindings running quantized embeddings, Whisper, and small VLMs inside browser workers."
+
+[[projects]]
+name = "automerge"
+repo = "automerge/automerge"
+url = "https://github.com/automerge/automerge"
+category = "Local-First Sync, CRDTs & Edge State"
+status = "MATURE"
+license = "MIT"
+language = "Rust"
+hardware = ["CPU-SIMD", "WebAssembly"]
+ram_floor = "<100MB"
+summary = "Columnar compressed JSON CRDT engine in Rust with Wasm bindings for offline-first collaborative AI workspaces."
+
+[[projects]]
+name = "loro"
+repo = "loro-dev/loro"
+url = "https://github.com/loro-dev/loro"
+category = "Local-First Sync, CRDTs & Edge State"
+status = "ACTIVE"
+license = "MIT"
+language = "Rust"
+hardware = ["CPU-SIMD", "WebAssembly"]
+ram_floor = "<100MB"
+summary = "Replayable Event-Graph Walker (Eg-walker) CRDT supporting fast Git-like time-travel branching for local documents."
+
+[[projects]]
+name = "gistdb"
+repo = "krishivmshah-source/gistdb"
+url = "https://github.com/krishivmshah-source/gistdb"
+category = "Local-First Sync, CRDTs & Edge State"
+status = "ACTIVE"
+license = "MIT"
+language = "Python"
+hardware = ["CPU-SIMD", "RPi5"]
+ram_floor = "<100MB"
+summary = "Serverless MVCC sharded encrypted database piggybacking on GitHub Gists, zero-quota HTTP 304 ETags, and HLC CRDT merges."
+
+[[projects]]
+name = "whisper.cpp"
+repo = "ggml-org/whisper.cpp"
+url = "https://github.com/ggml-org/whisper.cpp"
+category = "On-Device Speech & Vision-Language"
+status = "ACTIVE"
+license = "MIT"
+language = "C/C++"
+hardware = ["CPU-SIMD", "Apple-Silicon", "RPi5"]
+ram_floor = "<1GB-RAM"
+summary = "Plain C/C++ quantized Whisper ASR runtime capable of real-time streaming transcription on SBCs and laptops."
+
+[[projects]]
+name = "moondream"
+repo = "vikhyat/moondream"
+url = "https://github.com/vikhyat/moondream"
+category = "On-Device Speech & Vision-Language"
+status = "ACTIVE"
+license = "Apache-2.0"
+language = "Python"
+hardware = ["CPU-SIMD", "Apple-Silicon", "RPi5"]
+ram_floor = "<4GB-RAM"
+summary = "Compact sub-2B Vision-Language architecture engineered for real-time edge OCR, UI grounding, and visual QA."
+
+[[projects]]
+name = "piper"
+repo = "rhasspy/piper"
+url = "https://github.com/rhasspy/piper"
+category = "On-Device Speech & Vision-Language"
+status = "ARCHIVED"
+license = "MIT"
+language = "C++/Python"
+hardware = ["CPU-SIMD", "RPi5"]
+ram_floor = "<100MB"
+summary = "Fast VITS neural text-to-speech optimized for Raspberry Pi 4/5 (upstream repo archived; forks continue under OHF-Voice)."
+
+[[projects]]
+name = "aider"
+repo = "Aider-AI/aider"
+url = "https://github.com/Aider-AI/aider"
+category = "Privacy-First Local Dev & CI Agents"
+status = "ACTIVE"
+license = "Apache-2.0"
+language = "Python"
+hardware = ["CPU-SIMD", "Apple-Silicon"]
+ram_floor = "<1GB-RAM"
+summary = "Terminal pair-programming CLI using tree-sitter repository maps and unified diff editing compatible with local Ollama models."
+
+[[projects]]
+name = "dockopsy"
+repo = "krishivmshah-source/dockopsy"
+url = "https://github.com/krishivmshah-source/dockopsy"
+category = "Privacy-First Local Dev & CI Agents"
+status = "ACTIVE"
+license = "MIT"
+language = "Python"
+hardware = ["CPU-SIMD", "RPi5"]
+ram_floor = "<100MB"
+summary = "Zero-dependency privacy-first CLI forensics agent that scrubs secrets, builds Dockerfile stage DAGs, and patches BuildKit failures."
