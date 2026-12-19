@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="238" viewBox="0 0 640 238">
+  <rect width="640" height="238" rx="8" fill="#0d1117" stroke="#30363d" stroke-width="1"/>
+  <text x="20" y="30" fill="#e6edf3" font-family="monospace" font-size="13" font-weight="bold">awesome-local-first-ai (20 projects: 19 active/mature, 1 archived)</text>
+  <text x="20" y="64" fill="#cbd5e1" font-family="monospace" font-size="12">Quantized Inference Kernels</text>
+  <rect x="315" y="53" width="260" height="13" rx="2" fill="#38bdf8" />
+  <text x="585" y="64" fill="#f8fafc" font-family="monospace" font-size="12">5</text>
+  <text x="20" y="90" fill="#cbd5e1" font-family="monospace" font-size="12">Embedded Vector & Hybrid Retrieval</text>
+  <rect x="315" y="79" width="260" height="13" rx="2" fill="#818cf8" />
+  <text x="585" y="90" fill="#f8fafc" font-family="monospace" font-size="12">5</text>
+  <text x="20" y="116" fill="#cbd5e1" font-family="monospace" font-size="12">WebGPU & Browser Wasm Runtimes</text>
+  <rect x="315" y="105" width="104" height="13" rx="2" fill="#34d399" />
+  <text x="429" y="116" fill="#f8fafc" font-family="monospace" font-size="12">2</text>
+  <text x="20" y="142" fill="#cbd5e1" font-family="monospace" font-size="12">Local-First Sync, CRDTs & Edge State</text>
+  <rect x="315" y="131" width="156" height="13" rx="2" fill="#f472b6" />
+  <text x="481" y="142" fill="#f8fafc" font-family="monospace" font-size="12">3</text>
+  <text x="20" y="168" fill="#cbd5e1" font-family="monospace" font-size="12">On-Device Speech & Vision-Language</text>
+  <rect x="315" y="157" width="156" height="13" rx="2" fill="#fbbf24" />
+  <text x="481" y="168" fill="#f8fafc" font-family="monospace" font-size="12">3</text>
+  <text x="20" y="194" fill="#cbd5e1" font-family="monospace" font-size="12">Privacy-First Local Dev & CI Agents</text>
+  <rect x="315" y="183" width="104" height="13" rx="2" fill="#fb923c" />
+  <text x="429" y="194" fill="#f8fafc" font-family="monospace" font-size="12">2</text>
+</svg>
